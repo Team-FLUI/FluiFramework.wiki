@@ -2,7 +2,7 @@ First, make sure your minimal SDK is set to: 17763 (Version 1809).
 
 Add the following [NuGet package](https://www.nuget.org/packages/FluiFramework.UWP/0.0.22-alpha) to your project.
 
-Next you'll need to reference the package in your **App.xaml**. _flui_ is a reference in your XAML to FluiFramework.UWP.Core.
+Next you'll need to reference the package in your **App.xaml**. _flui_ is a reference in your XAML to _FluiFramework.UWP.Core_.
 
     <Application.Resources>
         <ResourceDictionary>
