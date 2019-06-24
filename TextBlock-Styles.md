@@ -15,4 +15,4 @@ For some sizes you can also use an icon next to it. In those cases, use this:
 * _FluentBodyIconStyle_
 * _FluentCaptionIconStyle_
 
-Please not that not all styles have a corresponding icon size, as it's not supposed to use icons on those sizes.
+Please note that not all styles have a corresponding icon size, as it's not supposed to use icons on those sizes.
