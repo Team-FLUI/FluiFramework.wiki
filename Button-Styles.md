@@ -2,3 +2,7 @@ You can use the following styles on Button controls to give them the correspondi
 
 * _FluentButtonStandardStyle_
 * _FluentButtonAccentStyle_
+
+There are also two button styles for the top of ContentDialogs. Those are:
+* _FluentDialogButtonCloseStyle_
+* _FluentDialogButtonBackStyle_
